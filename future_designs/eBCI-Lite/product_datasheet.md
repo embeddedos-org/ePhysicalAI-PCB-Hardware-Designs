@@ -45,7 +45,14 @@ target to design against, **not** a costed or quoted figure.
 The placeholder BOM at [`bom.csv`](bom.csv) currently sums to **$96.50**.
 That reading treats the former single `Cost (USD)` column as a **unit
 cost** — in particular E1–E8 as 8 × $4.10 = $32.80 — which `bom.csv` now
-states explicitly with separate unit-cost and line-total columns. The
+states explicitly in the canonical product-BOM schema
+(`tools/validate_products.py` `CANONICAL_BOM_COLUMNS`), with separate
+`Unit Cost USD` and `Extended Cost USD` columns and the TOTAL figure in
+the unit-cost column only (blank quantity/extended, per the validator's
+TOTAL convention — it is not double-counted). Adopting the canonical
+schema now means graduation needs no re-schema; it does not mean parts
+are selected or sourced — footprint, manufacturer/MPN variant, and
+source are `TBD` / placeholder where not yet chosen. The
 $96.50 is a partial, placeholder-price sum (six lines; no PCB, assembly,
 tablet, packaging, test, or compliance costs), so it neither supports
 nor refutes the $300 ceiling. Repricing against the ceiling is draft-stage
@@ -61,14 +68,17 @@ Applicable-standards register for the Specify stage. **Concept, not
 certified:** eBCI-Lite is a concept design; listing a standard here is
 not a claim of compliance, certification, or clinical/diagnostic
 capability, and no such claim is made for this product. Edition pins
-were read from the publishers' listings on 2026-12-11.
+were read from the publishers' listings on 2026-12-11 (IEC 80601-2-26,
+ISO 10993-1, and ISO/TR 24971 rows verified 2026-12-12).
 
 | Standard | Pinned edition | Role for eBCI-Lite |
 |---|---|---|
 | IEC 60601-1 | IEC 60601-1:2005+AMD1:2012+AMD2:2020 CSV (Ed. 3.2), stability 2030 ([IEC Webstore](https://webstore.iec.ch/en/publication/2612)) | General safety / essential performance parent |
 | IEC 60601-1-2 | IEC 60601-1-2:2014+AMD1:2020 CSV (Edition 4.1), stability 2030 ([IEC Webstore](https://webstore.iec.ch/en/publication/67554)) | EMC collateral |
 | IEC 62304 | IEC 62304:2006+AMD1:2015 CSV (Ed. 1.1), stability 2028 ([IEC Webstore](https://webstore.iec.ch/en/publication/6792)) | Software life-cycle parent for the eNI/eAI intent decoder |
-| ISO 14971 | ISO 14971:2019 (3rd ed.), with ISO/TR 24971 guidance ([ISO/TC 210 catalogue](https://www.iso.org/committee/54892/x/catalogue/)) | Risk-management parent |
+| IEC 60601-2-26 → IEC 80601-2-26 | IEC 60601-2-26 Ed. 3 (2012) was cancelled and replaced by IEC 80601-2-26:2019+AMD1:2024 CSV (base Edition 1.0, stability 2030) ([IEC Webstore](https://webstore.iec.ch/en/publication/26376)) — do not cite the 60601-2-26 edition as current | Particular requirements for electroencephalographs. **Applicability TBD:** whether this headband + intent decoder is an electroencephalograph as defined there, and for which intended environments, is a draft-stage determination; no applicability or compliance claim is made |
+| ISO 10993 | ISO 10993-1:2025 (Edition 6, 2025-11, Published) ([ISO](https://www.iso.org/cms/live/live/en/sites/isoorg/contents/data/standard/08/45/84512.html)); all other ISO 10993 parts **TBD / unpinned** | Biological-evaluation parent for the skin-contact electrodes and headband materials. Which parts/endpoints apply is TBD at draft stage; no biocompatibility claim is made |
+| ISO 14971 | ISO 14971:2019 (3rd ed.), with ISO/TR 24971:2020 guidance (2nd ed., informative) ([ISO](https://www.iso.org/standard/24971)) | Risk-management parent |
 
 Deliberately not pinned: ISO 15189 and IEC 61010-2-020 (laboratory /
 centrifuge scopes do not cover a headband). FHIR and IEEE 11073 are not
