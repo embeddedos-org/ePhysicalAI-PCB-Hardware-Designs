@@ -38,7 +38,7 @@ titlepage-background: "cover.png"
 
 **Publisher:** EmbeddedOS Organization
 
-**Repository:** `eHardware-Designs-Products`
+**Repository:** `ePhysicalAI-PCB-Hardware-Designs`
 
 **Ecosystem:** EmbeddedOS (eos, eAI, eNI, eBoot, ebuild, EoSim, eApps)
 
@@ -62,7 +62,7 @@ production-ready manufacturing documentation.
 ## Scope of This Book
 
 
-![Figure: eHardware-Designs-Products — 3D Product Visualization](images/product-3d.png)
+![Figure: ePhysicalAI-PCB-Hardware-Designs — 3D Product Visualization](images/product-3d.png)
 
 This reference covers three major product lines:
 
@@ -177,7 +177,7 @@ The ePAM platform defines four vehicle categories with a shared power architectu
 
 ## 1.3 Repository Structure
 
-Each product directory in the `eHardware-Designs-Products` repository contains:
+Each product directory in the `ePhysicalAI-PCB-Hardware-Designs` repository contains:
 
 ```
 product-name/
