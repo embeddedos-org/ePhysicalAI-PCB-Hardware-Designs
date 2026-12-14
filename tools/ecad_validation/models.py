@@ -222,7 +222,7 @@ class ProductRunResult:
             "receipt_id": f"receipt:{self.product_id}:{self.input_sha256[:16]}",
             "product": {"id": self.product_id, "path": self.product_path},
             "source": {
-                "repository": "https://github.com/embeddedos-org/eCAD-Hardware-Products",
+                "repository": "https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs",
                 "commit": self.source_commit,
                 "dirty": self.source_dirty,
                 "input_sha256": self.input_sha256,

@@ -1,4 +1,4 @@
-# Tooling required to generate and validate eCAD product data.
+# Tooling required to generate and validate ePhysicalAI-PCB-Hardware-Designs product data.
 #
 # Install:
 #     python3 -m pip install --user -r tools/requirements.txt

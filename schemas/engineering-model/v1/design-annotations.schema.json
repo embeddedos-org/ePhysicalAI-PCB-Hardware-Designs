@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://embeddedos.org/schemas/engineering-model/v1/design-annotations.schema.json",
-  "title": "eCAD Design Annotations v1",
+  "title": "ePhysicalAI-PCB-Hardware-Designs Design Annotations v1",
   "description": "Design intent a STEP file does not carry: which CAD part is which component, material assignment, joints and their limits, and components that exist in the design but not in the CAD. Every value states its source.",
   "type": "object",
   "additionalProperties": false,

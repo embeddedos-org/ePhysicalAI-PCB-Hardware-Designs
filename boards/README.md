@@ -3,7 +3,7 @@
 Development boards and kits relevant to the EmbeddedOS (EoS) ecosystem:
 what the OS supports today, and where hardware/CAD work is heading.
 
-Tracked by [#28](https://github.com/embeddedos-org/eCAD-Hardware-Products/issues/28)
+Tracked by [#28](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/issues/28)
 ("Development boards, kits, and CAD design-file reference"), which scopes the
 full catalog across Arduino/AVR, Raspberry Pi, ESP32/ESP8266, STM32, Nordic,
 FPGA, robotics, and AI-accelerator families.

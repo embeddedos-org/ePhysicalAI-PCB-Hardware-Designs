@@ -1,4 +1,4 @@
-"""KiCad file-format regression test (eCAD-Hardware-Products#50).
+"""KiCad file-format regression test (ePhysicalAI-PCB-Hardware-Designs#50).
 
 The KiCad file format is an s-expression with no comment syntax, but
 tools/cad_render.py used to emit `;` comment lines into generated

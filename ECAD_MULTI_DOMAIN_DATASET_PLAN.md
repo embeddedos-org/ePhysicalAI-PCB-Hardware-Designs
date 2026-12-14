@@ -1,4 +1,4 @@
-# eCAD multi-domain engineering dataset and validation plan
+# ePhysicalAI-PCB-Hardware-Designs multi-domain engineering dataset and validation plan
 
 Scope: issue #27 (Multi-Domain CAD Validation Pipeline), all nine domains plus
 cross-domain validation, answering the specification "Multi-Domain eCAD

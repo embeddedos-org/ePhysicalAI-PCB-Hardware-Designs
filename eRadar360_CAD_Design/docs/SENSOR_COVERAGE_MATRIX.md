@@ -133,4 +133,4 @@ OBD-II Port  ──CAN───►│     ┌────────▼──�
 
 ---
 
-*EmbeddedOS eCAD-Hardware-Products | eRadar360_CAD_Design | Document EOS-RADAR-SYS-001*
+*EmbeddedOS ePhysicalAI-PCB-Hardware-Designs | eRadar360_CAD_Design | Document EOS-RADAR-SYS-001*

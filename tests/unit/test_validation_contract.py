@@ -1,4 +1,4 @@
-"""Tests for the strict eCAD validation contract foundation."""
+"""Tests for the strict ePhysicalAI-PCB-Hardware-Designs validation contract foundation."""
 
 from __future__ import annotations
 

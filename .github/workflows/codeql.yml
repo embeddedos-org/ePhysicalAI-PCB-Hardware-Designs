@@ -18,7 +18,7 @@ permissions:
   security-events: write
 
 jobs:
-  # eCAD-Hardware-Products is a KiCad/CAD repository — no Python or C/C++ source.
+  # ePhysicalAI-PCB-Hardware-Designs is a KiCad/CAD repository — no Python or C/C++ source.
   # CodeQL Actions analysis is the only meaningful security scan here.
   analyze-actions:
     name: Analyze (GitHub Actions)

@@ -372,7 +372,7 @@ Limits, stated plainly:
   home eAI) — **open**, verified live 2026-12-02 (0× crop/drought in eAI).
   F8 is the hardware side AG4 contracts against.
 - Growth backlog **AG5** (eFarm Specify-stage spec, size M, home
-  eCAD-Hardware-Products) — **this spec IS the AG5 deliverable.** Seam 4.
+  ePhysicalAI-PCB-Hardware-Designs) — **this spec IS the AG5 deliverable.** Seam 4.
   Seam + journey stage: Stage 1 (choosing hardware — gateway, region,
   sensor set, power frame fixed in writing) + Stage 3 (building — AG1/AG3
   have no contract to build against until the spec exists).

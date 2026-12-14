@@ -7,7 +7,7 @@ business plan — enough for a donor to browse, evaluate, and sponsor.
 
 > Designs in this folder do **not** count toward the canonical
 > 13-product roster. They graduate (and move to a top-level directory
-> under [`eCAD-Hardware-Products`](https://github.com/embeddedos-org/eCAD-Hardware-Products))
+> under [`ePhysicalAI-PCB-Hardware-Designs`](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs))
 > only after they have a working KiCad schematic, a real BOM, and an
 > integration smoke test.
 

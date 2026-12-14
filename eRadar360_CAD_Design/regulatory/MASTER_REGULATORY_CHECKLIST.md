@@ -124,4 +124,4 @@ The eRadar360 requires clearance across **7 regulatory frameworks** before comme
 
 ---
 
-*EmbeddedOS eCAD-Hardware-Products | eRadar360_CAD_Design | Document EOS-RADAR-REG-MASTER*
+*EmbeddedOS ePhysicalAI-PCB-Hardware-Designs | eRadar360_CAD_Design | Document EOS-RADAR-REG-MASTER*

@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://embeddedos.org/schemas/hardware-validation/v1/requirements.schema.json",
-  "title": "eCAD Validation Requirements Catalog v1",
+  "title": "ePhysicalAI-PCB-Hardware-Designs Validation Requirements Catalog v1",
   "description": "Normative, evidence-backed requirements that validation checks evaluate.",
   "type": "object",
   "additionalProperties": false,

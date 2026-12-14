@@ -38,4 +38,4 @@ Donate-a-classroom model; ship-and-train via local NGO partners; curriculum loca
 
 > All numbers are **concept-stage estimates**. They will be sharpened when
 > this design graduates from `future_designs/` to its own top-level
-> directory under [`eCAD-Hardware-Products`](https://github.com/embeddedos-org/eCAD-Hardware-Products).
+> directory under [`ePhysicalAI-PCB-Hardware-Designs`](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs).

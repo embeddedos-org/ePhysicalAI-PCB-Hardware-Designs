@@ -2,16 +2,16 @@
 
 ## Repository purpose
 
-[](https://github.com/embeddedos-org/eCAD-Hardware-Products/actions/workflows/ci.yml) [](https://github.com/embeddedos-org/eCAD-Hardware-Products/actions/workflows/codeql.yml) [](https://github.com/embeddedos-org/eCAD-Hardware-Products/actions/workflows/scorecard.yml) [](LICENSE)
+[](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/actions/workflows/ci.yml) [](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/actions/workflows/codeql.yml) [](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/actions/workflows/scorecard.yml) [](LICENSE)
 
 ## First steps
 
-1. Read the [README](https://github.com/embeddedos-org/eCAD-Hardware-Products/blob/master/README.md) for the project's supported setup and usage path.
+1. Read the [README](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/blob/master/README.md) for the project's supported setup and usage path.
 2. Clone the repository and enter its directory:
 
 ```bash
-git clone https://github.com/embeddedos-org/eCAD-Hardware-Products.git
-cd eCAD-Hardware-Products
+git clone https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs.git
+cd ePhysicalAI-PCB-Hardware-Designs
 ```
 
 3. Check the root project inputs below before installing dependencies or selecting a build tool.
@@ -23,4 +23,4 @@ cd eCAD-Hardware-Products
 
 ## Scope note
 
-The default branch inspected for this page was `master` at [`348270767720`](https://github.com/embeddedos-org/eCAD-Hardware-Products/commit/348270767720ba989ff58c8ccf2bbbc2c934a67e). This page intentionally does not invent a universal build command when the repository's own documentation does not provide one.
+The default branch inspected for this page was `master` at [`348270767720`](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/commit/348270767720ba989ff58c8ccf2bbbc2c934a67e). This page intentionally does not invent a universal build command when the repository's own documentation does not provide one.

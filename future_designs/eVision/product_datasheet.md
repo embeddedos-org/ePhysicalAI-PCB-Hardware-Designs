@@ -52,7 +52,7 @@ before any silicon is committed.
 To take this design to draft:
 
 1. Open an issue on
-   [embeddedos-org/eCAD-Hardware-Products](https://github.com/embeddedos-org/eCAD-Hardware-Products/issues/new)
+   [embeddedos-org/ePhysicalAI-PCB-Hardware-Designs](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/issues/new)
    titled `[future_designs/eVision] graduate to draft`.
 2. Stand up `kicad/evision_schematic.kicad_sch` and start filling in
    the BOM at [`bom.csv`](bom.csv).

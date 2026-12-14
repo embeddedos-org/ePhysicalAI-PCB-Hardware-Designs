@@ -85,4 +85,4 @@ Both products use a shared multi-source power strategy:
 | [eos](https://github.com/embeddedos-org/eos) | Embedded OS firmware for AeroOS flight controllers |
 | [eAI](https://github.com/embeddedos-org/eAI) | AI for autonomous flight, obstacle avoidance, route planning |
 | [EoSim](https://github.com/embeddedos-org/EoSim) | Flight simulation & digital twin of AeroSwift vehicles |
-| [eCAD-Hardware-Products](https://github.com/embeddedos-org/eCAD-Hardware-Products) | Parent CAD design repository |
+| [ePhysicalAI-PCB-Hardware-Designs](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs) | Parent CAD design repository |

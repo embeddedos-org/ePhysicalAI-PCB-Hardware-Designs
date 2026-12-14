@@ -1,7 +1,7 @@
 # eRadar360 / Aegis One — CAD Design Package
 **Product:** eRadar360 (consumer) / Aegis One (OEM)
 **Category:** Automotive Safety — 360° Radar + Laser + V2X + AI Threat Detection
-**Repository:** `eCAD-Hardware-Products/eRadar360_CAD_Design`
+**Repository:** `ePhysicalAI-PCB-Hardware-Designs/eRadar360_CAD_Design`
 **Status:** Pre-production | Simulation Complete | Regulatory Documentation Complete
 
 ---
@@ -111,4 +111,4 @@ python3 simulation/factory_test/eradar360_factory_test.py --demo
 
 ---
 
-*Part of the EmbeddedOS eCAD-Hardware-Products ecosystem | github.com/embeddedos-org/eCAD-Hardware-Products*
+*Part of the EmbeddedOS ePhysicalAI-PCB-Hardware-Designs ecosystem | github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs*

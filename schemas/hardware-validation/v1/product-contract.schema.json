@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://embeddedos.org/schemas/hardware-validation/v1/product-contract.schema.json",
-  "title": "eCAD Product Validation Contract v1",
+  "title": "ePhysicalAI-PCB-Hardware-Designs Product Validation Contract v1",
   "description": "Declares the validation scope and requirement set for one hardware product.",
   "type": "object",
   "additionalProperties": false,

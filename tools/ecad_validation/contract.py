@@ -133,7 +133,7 @@ def build_product_manifest(
         "contract_version": CONTRACT_VERSION,
         "product": {"id": product.product_id, "path": product.product_path},
         "source": {
-            "repository": "https://github.com/embeddedos-org/eCAD-Hardware-Products",
+            "repository": "https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs",
             "commit": product.source_commit,
             "dirty": product.source_dirty,
             "input_sha256": product.input_sha256,

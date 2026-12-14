@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://embeddedos.org/schemas/engineering-model/v1/engineering-model.schema.json",
-  "title": "eCAD Engineering Semantic Model v1",
+  "title": "ePhysicalAI-PCB-Hardware-Designs Engineering Semantic Model v1",
   "description": "The bridge between CAD and every domain model. Physical structure comes from the CAD; design intent the CAD cannot carry comes from annotations; nothing is invented. Units are SI throughout.",
   "type": "object",
   "additionalProperties": false,

@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://embeddedos.org/schemas/cad-dataset/v1/cad-extraction.schema.json",
-  "title": "eCAD Raw CAD Extraction v1",
+  "title": "ePhysicalAI-PCB-Hardware-Designs Raw CAD Extraction v1",
   "description": "What a CAD importer read from the file and nothing else, in the file's declared length unit. Mass properties are for unit density: density is design intent, not geometry.",
   "type": "object",
   "additionalProperties": false,

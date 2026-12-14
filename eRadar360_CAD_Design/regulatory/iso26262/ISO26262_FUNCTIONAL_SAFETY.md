@@ -193,4 +193,4 @@ The OBD-II connection presents a unique attack surface. The eRadar360 implements
 
 ---
 
-*EmbeddedOS eCAD-Hardware-Products | eRadar360_CAD_Design | Document EOS-RADAR-SAFETY-001*
+*EmbeddedOS ePhysicalAI-PCB-Hardware-Designs | eRadar360_CAD_Design | Document EOS-RADAR-SAFETY-001*

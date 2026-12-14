@@ -1,8 +1,8 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://embeddedos.org/schemas/devboard-cad/v1/board-record.schema.json",
-  "title": "eCAD Development Board CAD Record v1.1",
-  "description": "Board-by-board master record for third-party development-board CAD availability, per eCAD-Hardware-Products issue #28. Records exact board identity, official-source hierarchy, per-format CAD availability, licensing, and commercial-reuse status. Family-level claims are not permitted: every record binds one exact board and revision. Contract 1.1.0 additionally requires machine-checkable evidence behind every availability claim: a positive claim must carry the SHA-256 of a file that was actually retrieved, and an unknown claim must carry no evidence at all. Availability is therefore no longer assertable by hand.",
+  "title": "ePhysicalAI-PCB-Hardware-Designs Development Board CAD Record v1.1",
+  "description": "Board-by-board master record for third-party development-board CAD availability, per ePhysicalAI-PCB-Hardware-Designs issue #28. Records exact board identity, official-source hierarchy, per-format CAD availability, licensing, and commercial-reuse status. Family-level claims are not permitted: every record binds one exact board and revision. Contract 1.1.0 additionally requires machine-checkable evidence behind every availability claim: a positive claim must carry the SHA-256 of a file that was actually retrieved, and an unknown claim must carry no evidence at all. Availability is therefore no longer assertable by hand.",
   "type": "object",
   "additionalProperties": false,
   "required": [

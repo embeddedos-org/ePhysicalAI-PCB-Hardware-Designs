@@ -1,8 +1,8 @@
-# eCAD Hardware Products
+# ePhysicalAI-PCB-Hardware-Designs
 
-[![CI](https://github.com/embeddedos-org/eCAD-Hardware-Products/actions/workflows/ci.yml/badge.svg)](https://github.com/embeddedos-org/eCAD-Hardware-Products/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/embeddedos-org/eCAD-Hardware-Products/actions/workflows/codeql.yml/badge.svg)](https://github.com/embeddedos-org/eCAD-Hardware-Products/actions/workflows/codeql.yml)
-[![Scorecard](https://github.com/embeddedos-org/eCAD-Hardware-Products/actions/workflows/scorecard.yml/badge.svg)](https://github.com/embeddedos-org/eCAD-Hardware-Products/actions/workflows/scorecard.yml)
+[![CI](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/actions/workflows/ci.yml/badge.svg)](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/actions/workflows/codeql.yml/badge.svg)](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/actions/workflows/codeql.yml)
+[![Scorecard](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/actions/workflows/scorecard.yml/badge.svg)](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/actions/workflows/scorecard.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Hardware design data and tooling for the **EmbeddedOS (EoS)** ecosystem: a
@@ -131,7 +131,7 @@ Freerouting 2.4.1 and Java 25+; see
 
 ## Where it fits in EoS
 
-In the EoS layer model, eCAD-Hardware-Products is the home of layer 1,
+In the EoS layer model, ePhysicalAI-PCB-Hardware-Designs is the home of layer 1,
 physical hardware: board designs, BOMs, power budgets and hardware
 validation evidence. Its Python tooling installs only PyPI packages and does
 not depend on other EoS repositories;
@@ -241,7 +241,7 @@ docs/               design docs, wiki pages, book sources, project page (docs/si
 - [boards/eos/README.md](boards/eos/README.md) and [tools/eos_boards/README.md](tools/eos_boards/README.md): EoS original boards and their builder
 - [docs/wiki/](docs/wiki/Home.md): wiki pages
 - [TESTING.md](TESTING.md), [SECURITY.md](SECURITY.md), [CHANGELOG.md](CHANGELOG.md)
-- Project page: <https://embeddedos-org.github.io/eCAD-Hardware-Products/> (deployed from `docs/site/`)
+- Project page: <https://embeddedos-org.github.io/ePhysicalAI-PCB-Hardware-Designs/> (deployed from `docs/site/`)
 
 ## Contributing
 

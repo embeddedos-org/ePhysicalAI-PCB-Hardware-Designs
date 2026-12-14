@@ -112,7 +112,7 @@ The three most time-critical actions are:
 ## Repository Structure
 
 ```
-eCAD-Hardware-Products/eRadar360_CAD_Design/
+ePhysicalAI-PCB-Hardware-Designs/eRadar360_CAD_Design/
 ├── README.md                          ← Master product index
 ├── SIMULATION_AND_COMPLIANCE_REPORT.md ← This document
 ├── hardware/                          ← KiCad, BOM, PCB stackup (12 files)
@@ -133,4 +133,4 @@ eCAD-Hardware-Products/eRadar360_CAD_Design/
 
 ---
 
-*EmbeddedOS eCAD-Hardware-Products | eRadar360_CAD_Design | Document EOS-RADAR-REPORT-001*
+*EmbeddedOS ePhysicalAI-PCB-Hardware-Designs | eRadar360_CAD_Design | Document EOS-RADAR-REPORT-001*

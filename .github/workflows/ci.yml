@@ -1,4 +1,4 @@
-name: CI - eCAD-Hardware-Products
+name: CI - ePhysicalAI-PCB-Hardware-Designs
 
 on:
   push:

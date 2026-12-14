@@ -46,7 +46,7 @@ from typing import Any, Dict, Iterable, List, Optional, Sequence, Tuple
 TOOL_ID = "devboard-cad-verifier@0.1.0"
 USER_AGENT = (
     "Mozilla/5.0 (compatible; eCAD-devboard-cad-verifier/0.1; "
-    "+https://github.com/embeddedos-org/eCAD-Hardware-Products)"
+    "+https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs)"
 )
 MAX_BYTES = 256 * 1024 * 1024
 DEFAULT_TIMEOUT = 30.0

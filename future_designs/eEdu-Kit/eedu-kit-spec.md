@@ -342,7 +342,7 @@ explicitly exclude.
 
 ## 12. Traceability
 
-- Growth backlog **E1** (eEdu-Kit onboarding spec, size S–M, home eCAD + ebuild +
+- Growth backlog **E1** (eEdu-Kit onboarding spec, size S–M, home ePhysicalAI-PCB-Hardware-Designs + ebuild +
   EoSim) — this spec IS the E1 deliverable: lesson zero + lesson one as one loop,
   RE1 gate as acceptance criteria, RE2 as input, RE3 as the named open gap.
   Seam 5, Ready 3. Seam + journey stage: Stage 1 (choosing hardware — a

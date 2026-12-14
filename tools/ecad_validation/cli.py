@@ -1,4 +1,4 @@
-"""Command-line interface for strict eCAD product validation."""
+"""Command-line interface for strict ePhysicalAI-PCB-Hardware-Designs product validation."""
 
 from __future__ import annotations
 
@@ -109,8 +109,8 @@ def _cmd_verify(args: argparse.Namespace) -> int:
 
 
 def build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(description="Evidence-backed eCAD validation")
-    parser.add_argument("--root", default=str(_repo_root()), help="eCAD repository root")
+    parser = argparse.ArgumentParser(description="Evidence-backed ePhysicalAI-PCB-Hardware-Designs validation")
+    parser.add_argument("--root", default=str(_repo_root()), help="ePhysicalAI-PCB-Hardware-Designs repository root")
     commands = parser.add_subparsers(dest="command", required=True)
 
     discover = commands.add_parser("discover", help="discover the complete product inventory")

@@ -375,7 +375,7 @@ acceptance test for closing it.
   eNet) — **open**, verified live 2026-11-20; the §2 meteorological channels
   are the hardware side EN4 contracts against.
 - Growth backlog **EN5** (eEnvStation Specify-stage spec, size M, home
-  eCAD-Hardware-Products) — **this spec IS the EN5 deliverable.** Seam 4.
+  ePhysicalAI-PCB-Hardware-Designs) — **this spec IS the EN5 deliverable.** Seam 4.
   Seam + journey stage: Stage 1 (choosing hardware — topology, gateway,
   sensor set, MCU, power frame fixed in writing) + Stage 3 (building —
   EN1/EN3 have no contract to build against until the spec exists).

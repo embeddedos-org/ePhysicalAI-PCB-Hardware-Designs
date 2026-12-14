@@ -2,9 +2,9 @@
 
 ## Contribution source of truth
 
-[CONTRIBUTING](https://github.com/embeddedos-org/eCAD-Hardware-Products/blob/master/CONTRIBUTING.md)
+[CONTRIBUTING](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/blob/master/CONTRIBUTING.md)
 
-Before proposing a change, also review the [README](https://github.com/embeddedos-org/eCAD-Hardware-Products/blob/master/README.md). Keep changes scoped, add tests appropriate to the affected behavior, and follow the repository's current automation and review requirements.
+Before proposing a change, also review the [README](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/blob/master/README.md). Keep changes scoped, add tests appropriate to the affected behavior, and follow the repository's current automation and review requirements.
 
 ## Build and dependency inputs found
 
@@ -32,4 +32,4 @@ ctest --test-dir build --output-on-failure
 
 ## Verification baseline
 
-This inventory comes from `master` at [`348270767720`](https://github.com/embeddedos-org/eCAD-Hardware-Products/commit/348270767720ba989ff58c8ccf2bbbc2c934a67e) and found 27 test-related paths among 1226 files. Re-check the source tree when that commit is no longer current.
+This inventory comes from `master` at [`348270767720`](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/commit/348270767720ba989ff58c8ccf2bbbc2c934a67e) and found 27 test-related paths among 1226 files. Re-check the source tree when that commit is no longer current.

@@ -1,4 +1,4 @@
-"""Contract tests for the versioned eCAD hardware validation schemas."""
+"""Contract tests for the versioned ePhysicalAI-PCB-Hardware-Designs hardware validation schemas."""
 
 import copy
 import json
@@ -56,7 +56,7 @@ def _provenance(path="tools/catalog/taxonomy.json"):
 def _tool():
     return {
         "tool_id": "ecad-validator",
-        "name": "eCAD validator",
+        "name": "ePhysicalAI-PCB-Hardware-Designs validator",
         "version": "1.0.0",
         "invocation": ["python3", "tools/validate_products.py"],
         "settings": {"render": False},
@@ -99,7 +99,7 @@ def _receipt():
         "receipt_id": "receipt-product-one",
         "product": {"id": "product-one", "path": "eExample_CAD_Design/product_one"},
         "source": {
-            "repository": "embeddedos-org/eCAD-Hardware-Products",
+            "repository": "embeddedos-org/ePhysicalAI-PCB-Hardware-Designs",
             "commit": COMMIT,
             "dirty": False,
             "input_sha256": SHA256,
@@ -180,7 +180,7 @@ def _valid_instances():
             "contract_version": "1.0.0",
             "product": {"id": "product-one", "path": "eExample_CAD_Design/product_one"},
             "source": {
-                "repository": "embeddedos-org/eCAD-Hardware-Products",
+                "repository": "embeddedos-org/ePhysicalAI-PCB-Hardware-Designs",
                 "commit": COMMIT,
                 "dirty": False,
                 "input_sha256": SHA256,

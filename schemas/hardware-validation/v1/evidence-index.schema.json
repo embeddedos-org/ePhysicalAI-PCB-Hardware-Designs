@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://embeddedos.org/schemas/hardware-validation/v1/evidence-index.schema.json",
-  "title": "eCAD Validation Evidence Index v1",
+  "title": "ePhysicalAI-PCB-Hardware-Designs Validation Evidence Index v1",
   "description": "Hash-bound index of evidence produced or consumed by a validation run.",
   "type": "object",
   "additionalProperties": false,

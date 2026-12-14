@@ -1178,7 +1178,7 @@ def validate(directory: Path, output: Path, registry: Optional[Dict[str, DomainA
     gate_results = [GateResult.from_checks(level, gates[level]) for level in GateLevel]
     tools: Dict[str, Dict[str, Any]] = {
         "ecad-validator": {
-            "tool_id": "ecad-validator", "name": "eCAD dataset validator", "version": VALIDATOR_VERSION,
+            "tool_id": "ecad-validator", "name": "ePhysicalAI-PCB-Hardware-Designs dataset validator", "version": VALIDATOR_VERSION,
             "invocation": ["python3", "tools/cad_dataset.py", "validate", item.repo_relative(item.root),
                            "--output", "<output directory>"],
             # The output path is host-specific; recording it would break portability.

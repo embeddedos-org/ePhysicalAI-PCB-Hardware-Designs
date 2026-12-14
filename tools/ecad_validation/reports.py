@@ -14,7 +14,7 @@ def product_markdown(product: ProductRunResult) -> str:
         f"# Validation report: {product.product_id}",
         "",
         f"- Product path: `{product.product_path}`",
-        f"- eCAD commit: `{product.source_commit}`",
+        f"- ePhysicalAI-PCB-Hardware-Designs commit: `{product.source_commit}`",
         f"- Input SHA-256: `{product.input_sha256}`",
         f"- Overall verdict: **{product.overall_verdict.value}**",
         f"- Eligible for ebuild: **{'yes' if product.eligible_for_ebuild else 'no'}**",
@@ -117,9 +117,9 @@ def junit_xml(result: RepositoryRunResult) -> bytes:
 def repository_markdown(result: RepositoryRunResult) -> str:
     summary = result.to_summary()
     lines = [
-        "# eCAD hardware validation summary",
+        "# ePhysicalAI-PCB-Hardware-Designs hardware validation summary",
         "",
-        f"- eCAD commit: `{result.source_commit}`",
+        f"- ePhysicalAI-PCB-Hardware-Designs commit: `{result.source_commit}`",
         f"- Inventory SHA-256: `{result.inventory_sha256}`",
         f"- Products executed: **{summary['product_count']}**",
         f"- Complete V0–V4 execution: **{'yes' if result.all_products_executed else 'no'}**",

@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://embeddedos.org/schemas/engineering-model/v1/mechanical-vocabulary.schema.json",
-  "title": "eCAD Mechanical Domain Vocabulary v1",
+  "title": "ePhysicalAI-PCB-Hardware-Designs Mechanical Domain Vocabulary v1",
   "description": "The scenarios and closed-form derivations the mechanical domain adapter implements. The generic requirements schema leaves both open; the mechanical adapter validates every mechanical requirement and reference against this document.",
   "type": "object",
   "additionalProperties": false,

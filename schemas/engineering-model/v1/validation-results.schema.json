@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://embeddedos.org/schemas/engineering-model/v1/validation-results.schema.json",
-  "title": "eCAD Per-Requirement Validation Results v1",
+  "title": "ePhysicalAI-PCB-Hardware-Designs Per-Requirement Validation Results v1",
   "description": "One result per requirement and reference of one run, each from the receipt check that decided it: what was measured against what, by which simulator at which version, on which inputs with which statuses, with which evidence. Generated from the run's receipt, compiled cases, execution records, stored environment record and engineering model; nothing in it is synthesised. Bound to its receipt by the receipt's full digest.",
   "type": "object",
   "additionalProperties": false,

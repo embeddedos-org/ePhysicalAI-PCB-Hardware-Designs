@@ -1,4 +1,4 @@
-"""Strict, evidence-backed validation contracts for eCAD products."""
+"""Strict, evidence-backed validation contracts for ePhysicalAI-PCB-Hardware-Designs products."""
 
 from .models import (
     CheckResult,

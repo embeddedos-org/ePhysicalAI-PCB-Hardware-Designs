@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://embeddedos.org/schemas/cad-dataset/v1/source-provenance.schema.json",
-  "title": "eCAD Dataset Sample Source Provenance v1",
+  "title": "ePhysicalAI-PCB-Hardware-Designs Dataset Sample Source Provenance v1",
   "description": "Hand-authored facts about where a sample's source artefact came from and on what terms it may be used. The builder copies these into the manifest and never supplies them itself: a licence the code filled in would be a licence nobody checked.",
   "type": "object",
   "additionalProperties": false,

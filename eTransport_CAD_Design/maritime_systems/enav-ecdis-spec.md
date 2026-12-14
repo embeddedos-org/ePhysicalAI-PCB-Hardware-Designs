@@ -484,13 +484,13 @@ still a result — the spec does not pre-decide the outcome.
 ## 9. Traceability
 
 - Growth backlog **V1** (S-100 readiness note + datasheet chart-line
-  refresh, size S, home eCAD) — **this spec IS the readiness-note half
+  refresh, size S, home ePhysicalAI-PCB-Hardware-Designs) — **this spec IS the readiness-note half
   of V1.** Seam: starting — a developer gets a specified reference
   design instead of a blank page; the S-57→S-101 path is written down
   before the 1 Jan 2029 cliff. The datasheet edit is the open remainder
   (§8.1).
 - Growth backlog **V2** (naval sensor-network interface contract, size
-  S inventory + M parser design, home eos + eNet + eCAD) — **the
+  S inventory + M parser design, home eos + eNet + ePhysicalAI-PCB-Hardware-Designs) — **the
   inventory half is executed in §5.2/§5.3 of this spec** (PGN sets,
   AIS handling, 0183 sentence list). The parser design is the open
   remainder (§8.2).

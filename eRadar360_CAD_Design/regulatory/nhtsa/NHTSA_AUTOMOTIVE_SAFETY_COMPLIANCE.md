@@ -184,4 +184,4 @@ The Basic Safety Message (BSM) broadcast must include:
 
 ---
 
-*EmbeddedOS eCAD-Hardware-Products | eRadar360_CAD_Design | Document EOS-RADAR-NHTSA-001*
+*EmbeddedOS ePhysicalAI-PCB-Hardware-Designs | eRadar360_CAD_Design | Document EOS-RADAR-NHTSA-001*

@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://embeddedos.org/schemas/hardware-validation/v1/validation-cases.schema.json",
-  "title": "eCAD Executable Validation Cases v1",
+  "title": "ePhysicalAI-PCB-Hardware-Designs Executable Validation Cases v1",
   "description": "Reviewed V3 golden or V4 corner cases executed by open-source reference adapters.",
   "type": "object",
   "additionalProperties": false,

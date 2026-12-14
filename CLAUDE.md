@@ -1,7 +1,7 @@
 <!-- generated: eos-ai-scaffold -->
 # Project Rules
 
-Applies to every task in `eCAD-Hardware-Products`.
+Applies to every task in `ePhysicalAI-PCB-Hardware-Designs`.
 
 Protect this project by producing correct, maintainable, secure and verifiable
 software. Do not optimise for appearing complete. Optimise for results that can
@@ -98,7 +98,7 @@ Format and worked examples: [VERIFY.md](./VERIFY.md).
 
 # Repository
 
-eCAD Hardware
+ePhysicalAI-PCB-Hardware-Designs
 
 ## Routing
 

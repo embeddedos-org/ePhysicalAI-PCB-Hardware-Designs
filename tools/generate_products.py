@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render eCAD product directories from the reviewable catalog under tools/catalog.
+"""Render ePhysicalAI-PCB-Hardware-Designs product directories from the reviewable catalog under tools/catalog.
 
 Why a generator
 ---------------
@@ -823,7 +823,7 @@ def main(argv: list[str] | None = None) -> int:
         0
     """
     parser = argparse.ArgumentParser(
-        description="Render eCAD product directories from tools/catalog."
+        description="Render ePhysicalAI-PCB-Hardware-Designs product directories from tools/catalog."
     )
     parser.add_argument("--division", help="Render only this division directory.")
     parser.add_argument(

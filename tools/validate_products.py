@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Structural and arithmetic validator for eCAD product design data.
+"""Structural and arithmetic validator for ePhysicalAI-PCB-Hardware-Designs product design data.
 
 Every product directory in this repository follows one shape: a datasheet, a
 bill of materials, a runnable simulation, and trees for CAD and PCB artefacts.
@@ -1061,7 +1061,7 @@ def main(argv: list[str] | None = None) -> int:
         0
     """
     parser = argparse.ArgumentParser(
-        description="Validate eCAD product design data for structural and arithmetic consistency."
+        description="Validate ePhysicalAI-PCB-Hardware-Designs product design data for structural and arithmetic consistency."
     )
     parser.add_argument(
         "divisions",

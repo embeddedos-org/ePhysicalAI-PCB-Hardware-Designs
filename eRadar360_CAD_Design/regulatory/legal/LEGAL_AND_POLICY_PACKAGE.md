@@ -107,4 +107,4 @@ All claims must include the following disclaimer: *"Performance may vary based o
 
 ---
 
-*EmbeddedOS eCAD-Hardware-Products | eRadar360_CAD_Design | Document EOS-RADAR-LEGAL-001*
+*EmbeddedOS ePhysicalAI-PCB-Hardware-Designs | eRadar360_CAD_Design | Document EOS-RADAR-LEGAL-001*

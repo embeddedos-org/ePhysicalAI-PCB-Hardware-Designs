@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://embeddedos.org/schemas/hardware-validation/v1/repository-bundle.schema.json",
-  "title": "eCAD Repository Validation Bundle v1",
+  "title": "ePhysicalAI-PCB-Hardware-Designs Repository Validation Bundle v1",
   "description": "Hash-bound index of product receipts and shared evidence for one complete repository inventory.",
   "type": "object",
   "additionalProperties": false,

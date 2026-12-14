@@ -1,4 +1,4 @@
-# Contributing to eCAD-Hardware-Products
+# Contributing to ePhysicalAI-PCB-Hardware-Designs
 
 Thank you for your interest in contributing!
 
@@ -15,8 +15,8 @@ Thank you for your interest in contributing!
 Requires Python 3.10 or newer (CI tests 3.10, 3.11 and 3.12).
 
 ```bash
-git clone https://github.com/embeddedos-org/eCAD-Hardware-Products.git
-cd eCAD-Hardware-Products
+git clone https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs.git
+cd ePhysicalAI-PCB-Hardware-Designs
 python3 -m pip install -r tools/requirements.txt
 python3 -m pip install pytest
 python3 run_all_tests.py          # runs pytest over tests/

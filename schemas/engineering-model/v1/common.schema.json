@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://embeddedos.org/schemas/engineering-model/v1/common.schema.json",
-  "title": "eCAD Engineering Model v1 Common Types",
+  "title": "ePhysicalAI-PCB-Hardware-Designs Engineering Model v1 Common Types",
   "description": "Shared closed definitions. Every engineering value is a quantity that states where it came from; an unknown value is null and says so.",
   "definitions": {
     "identifier": {

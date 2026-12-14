@@ -42,4 +42,4 @@ Pilot at 3 academic medical centres; donor-funded loaner pool while regulatory c
 > does not reconcile with either — none should be quoted as the cost of
 > a unit until repricing at draft stage (see `product_datasheet.md`).
 > They will be sharpened when this design graduates from `future_designs/` to its own top-level
-> directory under [`eCAD-Hardware-Products`](https://github.com/embeddedos-org/eCAD-Hardware-Products).
+> directory under [`ePhysicalAI-PCB-Hardware-Designs`](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs).

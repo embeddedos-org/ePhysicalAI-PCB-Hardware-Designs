@@ -2,7 +2,7 @@
 
 ## Scope and architecture
 
-eCAD-Hardware-Products is a collection of hardware and PCB designs organized by
+ePhysicalAI-PCB-Hardware-Designs is a collection of hardware and PCB designs organized by
 application domain. Each `*_CAD_Design/` directory is an independent design
 surface with its own maturity. Typical product lines contain datasheets, CSV
 bills of materials, Python power-budget simulations, and `hardware/pcb/`,

@@ -1,6 +1,6 @@
 {
   "_comment": [
-    "Curated component library for the eCAD product catalog.",
+    "Curated component library for the ePhysicalAI-PCB-Hardware-Designs product catalog.",
     "",
     "Every product BOM composes parts from this file by key, so a component",
     "carries the same manufacturer, part number, package and unit cost in every",

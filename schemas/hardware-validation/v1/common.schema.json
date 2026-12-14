@@ -1,8 +1,8 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://embeddedos.org/schemas/hardware-validation/v1/common.schema.json",
-  "title": "eCAD Hardware Validation v1 Common Types",
-  "description": "Shared closed types for the eCAD hardware validation contract.",
+  "title": "ePhysicalAI-PCB-Hardware-Designs Hardware Validation v1 Common Types",
+  "description": "Shared closed types for the ePhysicalAI-PCB-Hardware-Designs hardware validation contract.",
   "type": "object",
   "additionalProperties": false,
   "definitions": {

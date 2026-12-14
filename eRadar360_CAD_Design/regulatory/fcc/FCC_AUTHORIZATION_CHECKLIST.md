@@ -192,4 +192,4 @@ Canadian certification can typically be obtained simultaneously with FCC testing
 
 ---
 
-*EmbeddedOS eCAD-Hardware-Products | eRadar360_CAD_Design | Document EOS-RADAR-FCC-001*
+*EmbeddedOS ePhysicalAI-PCB-Hardware-Designs | eRadar360_CAD_Design | Document EOS-RADAR-FCC-001*

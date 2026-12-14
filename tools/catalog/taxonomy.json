@@ -1,6 +1,6 @@
 {
   "_comment": [
-    "The complete eCAD product taxonomy, mapped to the directory that serves it.",
+    "The complete ePhysicalAI-PCB-Hardware-Designs product taxonomy, mapped to the directory that serves it.",
     "",
     "Each entry is [taxonomy name, division directory, product slug]. A null slug",
     "means the name denotes the division itself rather than one product inside it.",

@@ -1,5 +1,5 @@
 """
-tests/unit/test_unit_core.py — Comprehensive eCAD unit tests
+tests/unit/test_unit_core.py — Comprehensive ePhysicalAI-PCB-Hardware-Designs unit tests
 SPDX-License-Identifier: MIT  Copyright (c) 2026 EmbeddedOS Foundation
 """
 import math

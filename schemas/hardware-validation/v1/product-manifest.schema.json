@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://embeddedos.org/schemas/hardware-validation/v1/product-manifest.schema.json",
-  "title": "eCAD Product Input Manifest v1",
+  "title": "ePhysicalAI-PCB-Hardware-Designs Product Input Manifest v1",
   "description": "Complete, hashed inventory of the inputs used for one product validation run.",
   "type": "object",
   "additionalProperties": false,

@@ -1,4 +1,4 @@
-"""V0-V4 orchestration for every committed eCAD product."""
+"""V0-V4 orchestration for every committed ePhysicalAI-PCB-Hardware-Designs product."""
 
 from __future__ import annotations
 
@@ -419,7 +419,7 @@ def validate_product(
     tools = {
         "ecad-validator": {
             "tool_id": "ecad-validator",
-            "name": "eCAD hardware validator",
+            "name": "ePhysicalAI-PCB-Hardware-Designs hardware validator",
             "version": "1.0.0",
             "invocation": ["python3", "tools/validate_products.py", "validate"],
             "settings": {"render": render},

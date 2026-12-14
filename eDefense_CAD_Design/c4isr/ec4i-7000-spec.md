@@ -444,12 +444,12 @@ until then, no performance figure is claimed.
 
 ## 9. Traceability
 
-- Growth backlog **D1** (compliance baseline refresh, size S, home eCAD +
+- Growth backlog **D1** (compliance baseline refresh, size S, home ePhysicalAI-PCB-Hardware-Designs +
   www) — **open**; the Suite B and 14-vs-12-layer discrepancies are
   recorded in §8.1 and in this spec's §1/§2/§5.5 without being resolved.
   D9/D13 refresh the citation to FAQ v2.2 + EO 14412 + NIST IR 8547 final.
 - Growth backlog **D2** (eC4I-7000 Specify-stage spec, size M, home
-  eCAD-Hardware-Products) — **this spec IS the D2 deliverable.** Seam 4.
+  ePhysicalAI-PCB-Hardware-Designs) — **this spec IS the D2 deliverable.** Seam 4.
   Seam + journey stage: Stage 1 (choosing hardware — platform, guard
   split, feed contracts, correlation targets fixed in writing) + Stage 6
   (integrating/shipping — the allied picture must ingest or the node
@@ -470,7 +470,7 @@ until then, no performance figure is claimed.
 - Growth backlog **D7** (CMMC posture note) — **carried** in §8.8; the
   posture note itself is not this spec's deliverable.
 - Growth backlog **D10** (mode-based power/thermal table, size S, home
-  eCAD) — **open**; §5.7/§6 are the single operating point it expands.
+  ePhysicalAI-PCB-Hardware-Designs) — **open**; §5.7/§6 are the single operating point it expands.
 - Growth backlog **D11–D14** — **carried** as evidence inputs (§8.7,
   §8.9, §9): D11 MOSA evidence update, D12 guard-contract follow-on,
   D13 crypto refresh, D14 implementing-guidance watch.
