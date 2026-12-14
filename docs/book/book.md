@@ -1,5 +1,5 @@
 ---
-title: "eHardware Designs & Products — Official Reference Guide"
+title: "ePhysicalAI-PCB-Hardware-Designs — Official Reference Guide"
 author: "Srikanth Patchava & EmbeddedOS Contributors"
 date: "April 2026"
 version: "v1.0.0"
