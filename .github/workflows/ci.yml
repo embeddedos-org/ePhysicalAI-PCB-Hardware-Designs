@@ -1,19 +1,128 @@
 name: CI - ePhysicalAI-PCB-Hardware-Designs
 
+# Every push and pull-request check for this repository: the test matrix, the
+# V0-V4 evidence run, the HDL / SPICE / CAD dataset jobs, the tag release, the
+# dev-board CAD record validation, and the workflow guard.
+# governance/workflows.json in embeddedos-org/.github limits this repository
+# to a fixed set of workflow files; add a job to an existing file instead of
+# adding a file.
+#
+# Pull requests get CI/CD only after review. On a pull request only the
+# workflow guard runs (and pr-policy.yml) until the pull request has an
+# approving review from a maintainer or a trusted review bot (see
+# reusable-approval-gate.yml in embeddedos-org/.github); the approval itself
+# (pull_request_review) then starts the CI/CD jobs, and later pushes to an
+# approved pull request run them again. Push, tag and workflow_dispatch runs
+# are not gated.
+#
+# This file merges the old ci.yml and the push / pull-request half of
+# devboard-cad.yml (its `validate` job). Each job keeps the events it had:
+#   test, validation-evidence, hdl, spice, cad-dataset: push to master or
+#     develop, push of a v* tag, pull requests into master. They never ran by
+#     hand, so they skip workflow_dispatch (added here for `validate`).
+#   release: push of a v* tag, after test and validation-evidence.
+#   validate: pull requests into master and pushes to master that change its
+#     own path lists (computed by the 'changes' job), and manual runs. Its
+#     scheduled sibling `revalidate` is in scheduled.yml.
 on:
   push:
     branches: [master, develop]
     tags: ["v*"]
   pull_request:
     branches: [master]
+    types: [opened, synchronize, reopened, ready_for_review]
+  # pull_request_review has no branch filter; each job checks the base branch
+  # itself so it keeps the pull_request branch list above.
+  pull_request_review:
+    types: [submitted]
+  # Was devboard-cad.yml's manual trigger; only `validate` runs on it here.
+  workflow_dispatch:
+
+# No workflow-level permissions: the old ci.yml had none, so its jobs ran with
+# the org default token, and keep doing so. `validate` carries devboard-cad.yml's
+# read-only permissions itself.
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  # Both source files cancelled the previous run on the same ref. A review
+  # that is not an approval starts a run whose jobs all skip; give it its own
+  # group so it never cancels a CI run that is in progress. Manual runs (only
+  # `validate`, was devboard-cad.yml) get their own group too, so a manual run
+  # never cancels the push CI of the same branch, as before the merge.
+  group: ci-${{ github.event.pull_request.number || github.ref }}${{ github.event_name == 'pull_request_review' && github.event.review.state != 'approved' && format('-review-{0}', github.run_id) || '' }}${{ github.event_name == 'workflow_dispatch' && '-dispatch' || '' }}
   cancel-in-progress: true
 
 jobs:
+  # CI/CD gate: 'true' for every non-pull-request event, and for a pull
+  # request with an approving review (scripts/check_pr_approval.py in
+  # embeddedos-org/.github).
+  approval:
+    if: github.event_name != 'pull_request_review' || github.event.review.state == 'approved'
+    # The gate reads the pull request's reviews; a called workflow cannot
+    # have more permissions than its caller grants.
+    permissions:
+      contents: read
+      pull-requests: read
+    uses: embeddedos-org/.github/.github/workflows/reusable-approval-gate.yml@master
+
+  # Runs on every pull request, approved or not, and every push; not again
+  # for a review. Fails when .github/workflows/ holds a file the allowlist in
+  # embeddedos-org/.github does not allow.
+  workflow-guard:
+    permissions:
+      contents: read
+    uses: embeddedos-org/.github/.github/workflows/reusable-workflow-guard.yml@master
+
+  # Path filters for `validate` (was devboard-cad.yml, whose pull_request and
+  # push triggers had different `paths:` lists). A workflow has one `paths:`
+  # list, so per-job filters are computed here from the commit range instead.
+  # Pushes with no usable `before` commit, and manual runs, select every job.
+  changes:
+    name: Detect changed paths
+    needs: approval
+    if: needs.approval.outputs.approved == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      devboard_pr: ${{ steps.diff.outputs.devboard_pr }}
+      devboard_push: ${{ steps.diff.outputs.devboard_push }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - id: diff
+        env:
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          all=false
+          case "$EVENT" in
+            pull_request|pull_request_review) range="HEAD^1..HEAD" ;;
+            push)
+              if [[ "$BEFORE" =~ ^0+$ ]] || ! git cat-file -e "${BEFORE}^{commit}" 2>/dev/null; then
+                all=true
+              else
+                range="$BEFORE..$GITHUB_SHA"
+              fi ;;
+            *) all=true ;;
+          esac
+          changed() {
+            if $all; then echo true; return; fi
+            if [ -n "$(git diff --name-only "$range" -- "$@")" ]; then echo true; else echo false; fi
+          }
+          # devboard-cad.yml's own path entry is now this file.
+          {
+            echo "devboard_pr=$(changed ':(glob)schemas/devboard-cad/**' ':(glob)tools/devboard_cad/**' ':(glob)tests/unit/test_devboard_*.py' ':(glob)boards/cad/**' .github/workflows/ci.yml)"
+            echo "devboard_push=$(changed ':(glob)schemas/devboard-cad/**' ':(glob)tools/devboard_cad/**' ':(glob)boards/cad/**')"
+          } | tee -a "$GITHUB_OUTPUT"
+
   test:
     name: Test (Python ${{ matrix.python-version }}, ${{ matrix.os }})
+    needs: approval
+    if: needs.approval.outputs.approved == 'true' && github.event_name != 'workflow_dispatch' && (github.event.pull_request == null || github.event.pull_request.base.ref == 'master')
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
@@ -66,6 +175,8 @@ jobs:
 
   validation-evidence:
     name: Execute complete V0-V4 evidence run
+    needs: approval
+    if: needs.approval.outputs.approved == 'true' && github.event_name != 'workflow_dispatch' && (github.event.pull_request == null || github.event.pull_request.base.ref == 'master')
     runs-on: ubuntu-22.04
     steps:
       - uses: actions/checkout@v4
@@ -102,6 +213,8 @@ jobs:
 
   hdl:
     name: Digital dataset (Icarus Verilog) and V0-V4
+    needs: approval
+    if: needs.approval.outputs.approved == 'true' && github.event_name != 'workflow_dispatch' && (github.event.pull_request == null || github.event.pull_request.base.ref == 'master')
     runs-on: ubuntu-22.04
     env:
       # The HDL simulation tests skip without Icarus Verilog; here a skip is a failure.
@@ -146,6 +259,8 @@ jobs:
 
   spice:
     name: Electrical dataset (ngspice) and V0-V4
+    needs: approval
+    if: needs.approval.outputs.approved == 'true' && github.event_name != 'workflow_dispatch' && (github.event.pull_request == null || github.event.pull_request.base.ref == 'master')
     runs-on: ubuntu-22.04
     env:
       # The electrical simulation tests skip without ngspice; here a skip is a failure.
@@ -193,6 +308,8 @@ jobs:
 
   cad-dataset:
     name: CAD dataset extraction and V0-V4
+    needs: approval
+    if: needs.approval.outputs.approved == 'true' && github.event_name != 'workflow_dispatch' && (github.event.pull_request == null || github.event.pull_request.base.ref == 'master')
     runs-on: ubuntu-22.04
     env:
       # The dataset tests skip without the CAD kernel; here a skip is a failure.
@@ -243,11 +360,61 @@ jobs:
   release:
     name: Create GitHub Release
     runs-on: ubuntu-22.04
-    needs: [test, validation-evidence]
-    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [approval, test, validation-evidence]
+    if: needs.approval.outputs.approved == 'true' && (startsWith(github.ref, 'refs/tags/v'))
     permissions:
       contents: write
     steps:
       - uses: softprops/action-gh-release@v2
         with:
           generate_release_notes: true
+
+  # Was devboard-cad.yml (the `validate` job; `revalidate` is in scheduled.yml).
+  # Issue #28. Two jobs with deliberately different contracts:
+  #
+  #   validate     offline, blocking. Nothing about it depends on a vendor being reachable,
+  #                so it can gate every pull request without ever going red for a reason
+  #                the author cannot fix.
+  #   revalidate   networked, scheduled, non-blocking. A CAD database decays: URLs move,
+  #                vendors reorganise, revisions supersede. This job re-fetches what the
+  #                records claim and reports drift instead of letting the database quietly
+  #                become wrong between merges.
+  validate:
+    name: Validate records (offline)
+    runs-on: ubuntu-22.04
+    needs: [approval, changes]
+    # devboard-cad.yml ran this on pull requests into master (its pull_request
+    # paths), pushes to master (its push paths) and workflow_dispatch; never
+    # on its schedule.
+    if: >-
+      needs.approval.outputs.approved == 'true'
+      && (github.event_name != 'schedule')
+      && (github.event_name == 'workflow_dispatch'
+      || (github.event_name == 'push' && github.ref == 'refs/heads/master' && needs.changes.outputs.devboard_push == 'true')
+      || ((github.event_name == 'pull_request' || github.event_name == 'pull_request_review')
+      && github.event.pull_request.base.ref == 'master' && needs.changes.outputs.devboard_pr == 'true'))
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: tools/requirements.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r tools/requirements.txt
+          python -m pip install pytest
+
+      - name: Validate every record against the schema
+        run: python tools/devboard_cad/validate_records.py
+
+      - name: Check the design-file mirror is complete, intact and licensed
+        run: python tools/devboard_cad/mirror.py check
+
+      - name: Run the dev-board test suites
+        run: python -m pytest tests/unit/test_devboard_database.py tests/unit/test_devboard_verify.py tests/unit/test_devboard_mirror.py -v

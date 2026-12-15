@@ -14,6 +14,20 @@ import run_all_tests
 REPOSITORY_ROOT = Path(__file__).resolve().parents[2]
 CI_WORKFLOW = REPOSITORY_ROOT / ".github" / "workflows" / "ci.yml"
 
+# Pull requests get CI/CD only after an approving review (the `approval` job,
+# reusable-approval-gate.yml in embeddedos-org/.github). This is the one
+# condition the CI/CD jobs may carry: it is 'true' for every push, and for a
+# pull request into master once approved; workflow_dispatch exists in ci.yml
+# only for the dev-board `validate` job.
+APPROVAL_GATE = (
+    "needs.approval.outputs.approved == 'true' && github.event_name != 'workflow_dispatch'"
+    " && (github.event.pull_request == null || github.event.pull_request.base.ref == 'master')"
+)
+
+# Jobs that deliberately run a subset of tests/ (the dev-board job, was
+# devboard-cad.yml) or name one in a path filter (the `changes` job).
+SUBSET_JOBS = ("changes", "validate")
+
 
 def _job(workflow: str, name: str) -> Dict[str, Any]:
     """One job of the workflow, read strictly in the layout ci.yml uses.
@@ -82,13 +96,18 @@ class TestCIWorkflow(unittest.TestCase):
 
     def test_runs_complete_suite_through_repository_runner(self):
         self.assertIn("run: python run_all_tests.py --tb=short", self.workflow)
+        workflow = self.workflow
+        for name in SUBSET_JOBS:
+            job = "\n".join(self._job_lines(name))
+            self.assertNotIn("run_all_tests.py", job)
+            workflow = workflow.replace(job, "")
         for incomplete_path in (
             "tests/unit/",
             "tests/functional/",
             "tests/performance/",
             "tests/simulation/",
         ):
-            self.assertNotIn(incomplete_path, self.workflow)
+            self.assertNotIn(incomplete_path, workflow)
 
     def test_executes_and_verifies_complete_inventory_evidence(self):
         self.assertIn("validation-evidence:", self.workflow)
@@ -96,7 +115,7 @@ class TestCIWorkflow(unittest.TestCase):
         self.assertIn("--mode evidence", self.workflow)
         self.assertIn("verify-bundle", self.workflow)
         self.assertIn("uses: actions/upload-artifact@v4", self.workflow)
-        self.assertIn("needs: [test, validation-evidence]", self.workflow)
+        self.assertIn("needs: [approval, test, validation-evidence]", self.workflow)
 
     def test_windows_long_paths_are_enabled_before_checkout(self):
         """The longest path here only fits on Windows with core.longpaths.
@@ -221,7 +240,7 @@ class TestCIWorkflow(unittest.TestCase):
         self.assertNotIn("dist/*.whl", self.workflow)
 
     def assert_the_suite_runs_whole_and_required(self, name: str, variable: str) -> None:
-        """The job runs, unconditionally, the whole suite with the variable set to 1.
+        """The job runs, gated only by approval, the whole suite with the variable set to 1.
 
         Each of these read as green with the simulation tests skipped, and
         the substring checks of the tests below let every one through: an
@@ -229,9 +248,13 @@ class TestCIWorkflow(unittest.TestCase):
         or `-k` on it, and the variable set to 0 in a step's own env. So did
         `if: false` on the check or the validate step (review HT-8): no step
         runs conditionally except the evidence upload, and that one always.
+        The job's only condition is the pull-request approval gate, exactly.
         """
         job = _job(self.workflow, name)
-        self.assertEqual(set(job["keys"]), {"name", "runs-on", "env", "steps"}, "no if:, continue-on-error or matrix")
+        self.assertEqual(set(job["keys"]), {"name", "needs", "if", "runs-on", "env", "steps"},
+                         "no continue-on-error or matrix")
+        self.assertEqual(job["keys"]["needs"], "approval")
+        self.assertEqual(job["keys"]["if"], APPROVAL_GATE, "no condition but the approval gate")
         self.assertEqual(job["env"], {variable: '"1"'})
         self.assertEqual(job["text"].count(variable), 1, "set once, for the whole job, and never overridden")
         suite = [step for step in job["steps"] if "run_all_tests.py" in step.get("run", "")]
