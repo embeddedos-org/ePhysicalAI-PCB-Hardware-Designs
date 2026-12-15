@@ -1,0 +1,70 @@
+name: Scheduled
+
+# Every job of this repository whose only triggers are schedule and
+# workflow_dispatch: nightly, weekly, sanity, drift and health checks.
+# governance/workflows.json in embeddedos-org/.github limits this repository
+# to a fixed set of workflow files; add a job to an existing file instead of
+# adding a file.
+#
+# One cron today, so no per-job schedule gate or manual 'only' input is
+# needed. If a second cron is added, gate each job on
+# github.event.schedule == '<its cron>'.
+on:
+  schedule:
+    # Was devboard-cad.yml. Weekly drift check. Records age against the
+    # vendors, not against this repository.
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+
+# devboard-cad.yml's permissions (the only source file).
+permissions:
+  contents: read
+
+jobs:
+  # Was devboard-cad.yml (the `revalidate` job; `validate` is in ci.yml).
+  # Issue #28. Two jobs with deliberately different contracts:
+  #
+  #   validate     offline, blocking. Nothing about it depends on a vendor being reachable,
+  #                so it can gate every pull request without ever going red for a reason
+  #                the author cannot fix.
+  #   revalidate   networked, scheduled, non-blocking. A CAD database decays: URLs move,
+  #                vendors reorganise, revisions supersede. This job re-fetches what the
+  #                records claim and reports drift instead of letting the database quietly
+  #                become wrong between merges.
+  revalidate:
+    name: Re-check claimed URLs against the vendors
+    runs-on: ubuntu-22.04
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    # devboard-cad.yml's workflow-level concurrency (workflow name + ref,
+    # cancel-in-progress), now on the job.
+    concurrency:
+      group: devboard-cad-${{ github.ref }}
+      cancel-in-progress: true
+    # Advisory: a vendor outage or a new bot challenge is not a defect in this repository.
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: tools/requirements.txt
+
+      # validate_records.py imports jsonschema: the install step is required
+      # here too — the 2026-10-26 scheduled run failed without it.
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r tools/requirements.txt
+
+      - name: Re-fetch every claimed file and compare digests
+        run: python tools/devboard_cad/validate_records.py --revalidate --min-interval 2
+
+      - name: Upload the drift report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: devboard-cad-drift
+          path: devboard-cad-drift.json
+          if-no-files-found: ignore
