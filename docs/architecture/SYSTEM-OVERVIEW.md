@@ -15,6 +15,10 @@ ePhysicalAI-PCB-Hardware-Designs is the hardware design and validation repositor
 - **CAD dataset and engineering model**: three dataset items in `datasets/cad/` processed by `tools/ecad_model/` through `tools/cad_dataset.py` (see [docs/cad-dataset-engineering-model-v1.md](../cad-dataset-engineering-model-v1.md)).
 - **Generators**: `tools/generate_products.py` (datasheets, BOMs, power scripts from `tools/catalog/`) and `tools/cad_render.py` (placed-only PCB, power netlist, DXF outline, OpenSCAD enclosure).
 - **Other content**: Verilog modules in `rtl/`, tracked silicon records in `parts/silicon/`, documentation, a book and a project page under `docs/`.
+- **Application and script code inside domain trees**: Flutter and React Native companion apps, a TypeScript location service and scenario and factory-test scripts under `eRadar360_CAD_Design/` (`mobile/`, `firmware/`, `simulation/`), and per-product simulation scripts across the domain trees. No workflow builds or tests the apps.
+- **Contributor and agent documents**: role files under `.ai/`, a work ledger (`TASKS.md`), verification states (`VERIFY.md`) and a decision log (`MEMORY.md`).
+
+The 26 subsystems and where each is described are listed in the [README coverage table](README.md#subsystem-coverage).
 
 The repository [README](../../README.md) states that nothing in it is a released, manufactured or certified product, and [boards/eos/README.md](../../boards/eos/README.md) states that no original board has been manufactured or bench tested. This document does not claim otherwise.
 
@@ -97,7 +101,8 @@ This repository ships no firmware image or runtime service. Its outputs are file
 - AutoSchematic from a canonical circuit graph (EB:B08) and a parametric enclosure from real PCB geometry (EB:B09).
 - A hardware-owned validation workspace that keeps preview, validation, protected staging and production stores separate (architecture.md §4.1, EI07).
 - EnviroSense hardware entered here or based on an existing product (OD-6, ADR-209, EI08).
-- Board facts here are the source from which eos, EoSim and eBoot board descriptors are derived (ADR-206).
+- Board facts here are the source from which eos, EoSim and eBoot board descriptors are derived (ADR-206). Each board gets a stable board ID (EI34).
+- Register entries owned here (HW01, HW03, HW04, HW05, HW07, HW09, HW13, HW16, HW17, HW21, HW22, HW27, HW30, V1007, V1017, V1021, V1022, V1035, C11, K04, register L10) gain backlog items and implementations; see the [README traceability table](README.md#capability-register-entries).
 
 ## Gaps
 
@@ -107,4 +112,6 @@ This repository ships no firmware image or runtime service. Its outputs are file
 | Some product datasheets carry regulatory and maturity statements without evidence in the repository; no lint checks them | Adoption map (EPHYS-001); no claim-lint step in `.github/workflows/` | EI16 ([.github#57](https://github.com/embeddedos-org/.github/issues/57)) |
 | GitHub release titles still read "Production Ready" (v1.4.0) and "Production Release" (v1.0.0), which the repository README contradicts ("Nothing in it is a released, manufactured or certified product") | `gh release list` on 2026-12-15; [README](../../README.md) "Status" | EI16 ([.github#57](https://github.com/embeddedos-org/.github/issues/57)) |
 | EnviroSense not in the hardware inventory | `tools/catalog/product_inventory.json`; no `rg` match in the tree | EI08 ([embeddedos-stack#68](https://github.com/embeddedos-org/embeddedos-stack/issues/68)); OD-6 |
-| ADR-206 makes board facts here the source for eos, EoSim and eBoot descriptors; this repository instead names the eos descriptors as the single source of truth and publishes no board ID for them to carry | [boards/README.md](../../boards/README.md), section "Boards with EoS descriptors today" | [ePhysicalAI-PCB-Hardware-Designs#154](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/issues/154) |
+| ADR-206 makes board facts here the source for eos, EoSim and eBoot descriptors; this repository instead names the eos descriptors as the single source of truth and publishes no board ID for them to carry | [boards/README.md](../../boards/README.md), section "Boards with EoS descriptors today" | [#153](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/issues/153) (from checklist [#154](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/issues/154)); EI34 ([#152](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/issues/152)) |
+| eRadar360 app sources sit in a hardware repository with no home in the organisation design and no CI | `eRadar360_CAD_Design/mobile/`; no app step in `.github/workflows/` | tracked in [ePhysicalAI-PCB-Hardware-Designs#154](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/issues/154) |
+| Most capability register entries owned here have no implementation and no backlog item | [README traceability table](README.md#capability-register-entries) | tracked in [ePhysicalAI-PCB-Hardware-Designs#154](https://github.com/embeddedos-org/ePhysicalAI-PCB-Hardware-Designs/issues/154) |
