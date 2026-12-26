@@ -202,7 +202,7 @@
     (comp (ref "BT1")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "18-hour endurance pack")
+      (description "Internal battery pack")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -213,7 +213,7 @@
     (comp (ref "BT2")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "18-hour endurance pack")
+      (description "Internal battery pack")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -224,7 +224,7 @@
     (comp (ref "BT3")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "18-hour endurance pack")
+      (description "Internal battery pack")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -235,7 +235,7 @@
     (comp (ref "BT4")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "18-hour endurance pack")
+      (description "Internal battery pack")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -246,7 +246,7 @@
     (comp (ref "BT5")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "18-hour endurance pack")
+      (description "Internal battery pack")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -257,7 +257,7 @@
     (comp (ref "BT6")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "18-hour endurance pack")
+      (description "Internal battery pack")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -268,7 +268,7 @@
     (comp (ref "BT7")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "18-hour endurance pack")
+      (description "Internal battery pack")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -279,7 +279,7 @@
     (comp (ref "BT8")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "18-hour endurance pack")
+      (description "Internal battery pack")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -290,7 +290,7 @@
     (comp (ref "BT9")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "18-hour endurance pack")
+      (description "Internal battery pack")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -301,7 +301,7 @@
     (comp (ref "BT10")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "18-hour endurance pack")
+      (description "Internal battery pack")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -312,7 +312,7 @@
     (comp (ref "BT11")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "18-hour endurance pack")
+      (description "Internal battery pack")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -323,7 +323,7 @@
     (comp (ref "BT12")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "18-hour endurance pack")
+      (description "Internal battery pack")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")

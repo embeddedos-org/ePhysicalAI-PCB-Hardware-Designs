@@ -11,7 +11,7 @@ Rural connectivity node combining a small-cell base station with long-range poin
 | **Coverage** | 8 km radius rural macro, 64 concurrent users |
 | **Backhaul** | Point-to-point 5-6 GHz, 40 km at 400 Mbps |
 | **Spectrum** | Sub-6GHz NR bands plus licensed-exempt backhaul |
-| **Power** | 200W solar array with 48-hour battery autonomy |
+| **Power** | 200W solar array; 5.4 h on the 40-cell pack at continuous load |
 | **Mounting** | Tower or pole, 30 kg including radome |
 | **Environment** | IP66, -30degC to +55degC |
 
