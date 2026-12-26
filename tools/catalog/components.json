@@ -1852,6 +1852,7 @@
       "value": "2000mAh LiPo",
       "footprint": "Pouch",
       "description": "3.7V 2000mAh LiPo cell with protection",
+      "cell_wh": 7.4,
       "cost": 8.4,
       "source": "Custom",
       "assembly": true
@@ -1862,6 +1863,7 @@
       "value": "3500mAh 18650",
       "footprint": "18650",
       "description": "3.6V 3500mAh Li-ion cylindrical cell",
+      "cell_wh": 12.6,
       "cost": 4.6,
       "source": "Digi-Key",
       "assembly": true
@@ -1872,6 +1874,7 @@
       "value": "3.6Ah LiSOCl2",
       "footprint": "A-size",
       "description": "3.6V 3.6Ah lithium thionyl chloride primary cell",
+      "cell_wh": 12.96,
       "cost": 9.8,
       "source": "Mouser",
       "assembly": true

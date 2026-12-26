@@ -104,6 +104,42 @@ class TestCatalogIntegrity(unittest.TestCase):
                     self.assertTrue(generate_products.render_bom(product, self.library))
                     self.assertTrue(generate_products.render_power_sim(product))
 
+    def test_datasheet_run_time_is_what_the_cells_give(self):
+        """A budget board with cells states the run time its own script prints (#164)."""
+        checked = []
+        for catalog in self.catalogs:
+            for product in catalog.get("products", []):
+                cells, _ = generate_products.pack_energy(product, self.library)
+                if product["power"]["kind"] != "budget" or not cells:
+                    continue
+                with self.subTest(product=product["slug"]):
+                    source = generate_products.render_power_sim(product, self.library)
+                    out = subprocess.run(
+                        [sys.executable, "-c", source], capture_output=True, text=True, check=True
+                    ).stdout
+                    run_time = out.strip().splitlines()[-1].rsplit(": ", 1)[1]
+                    self.assertRegex(run_time, r"^\d+\.\d h$")
+                    specs = " | ".join(str(value) for _, value in product["specs"])
+                    self.assertIn(f"{run_time} on the {cells}-cell", specs)
+                    checked.append(product["slug"])
+        self.assertTrue(checked, "no budget product carries cells; this test checks nothing")
+
+    def test_backup_coin_cells_do_not_count_as_a_pack(self):
+        product = {"bom": [{"ref": "BT1", "part": "batt_coin_cr2032", "qty": 2}]}
+        self.assertEqual(generate_products.pack_energy(product, self.library), (0, 0.0))
+
+    def test_run_time_uses_input_power_not_load_power(self):
+        product = {
+            "slug": "probe",
+            "bom": [{"ref": "BT1", "part": "batt_18650", "qty": 10}],
+            "power": {"kind": "budget", "label": "P", "efficiency": 0.5, "loads": [["x", 6.3]]},
+        }
+        source = generate_products.render_power_sim(product, self.library)
+        out = subprocess.run(
+            [sys.executable, "-c", source], capture_output=True, text=True, check=True
+        ).stdout
+        self.assertIn("10-cell, 126.0 Wh pack: 10.0 h", out)
+
     def test_product_slugs_are_unique_within_a_division(self):
         for catalog in self.catalogs:
             slugs = [p["slug"] for p in catalog.get("products", [])]

@@ -288,16 +288,45 @@ def render_datasheet(product: dict) -> str:
     return "\n".join(out)
 
 
-def render_power_sim(product: dict) -> str:
+def pack_energy(product: dict, library: dict[str, dict]) -> tuple[int, float]:
+    """Return the number of cells that run the board, and their energy in Wh.
+
+    Only parts with a ``cell_wh`` count. A coin cell has none: on these boards
+    it keeps a clock or a tamper circuit alive, it does not carry the load.
+
+    Args:
+        product: A product record.
+        library: The component library from load_components().
+
+    Returns:
+        (cells, watt-hours); (0, 0.0) when no such cell is on the BOM.
+
+    Example:
+        >>> pack_energy({"bom": [{"ref": "BT1", "part": "c", "qty": 2}]},
+        ...             {"c": {"cell_wh": 12.5}})
+        (2, 25.0)
+    """
+    cells, energy = 0, 0.0
+    for entry in product.get("bom", []):
+        cell_wh = library.get(entry["part"], {}).get("cell_wh")
+        if cell_wh:
+            cells += entry["qty"]
+            energy += entry["qty"] * cell_wh
+    return cells, round(energy, 2)
+
+
+def render_power_sim(product: dict, library: dict[str, dict] | None = None) -> str:
     """Render a runnable power simulation for a product.
 
     Two shapes are supported, matching what the repository already uses. A
     ``budget`` simulation sums continuous loads and reports bus current; a
     ``duty`` simulation weights per-mode currents by duty cycle and reports
-    average draw and battery life.
+    average draw and battery life. A ``budget`` product with cells on its BOM
+    also reports how long they carry the load.
 
     Args:
         product: A product record carrying a ``power`` block.
+        library: The component library, needed only for the run time.
 
     Returns:
         Python source for simulation/power_budget_sim.py.
@@ -323,6 +352,14 @@ def render_power_sim(product: dict) -> str:
         bus_v = power.get("bus_v", 12)
         efficiency = power.get("efficiency", 0.85)
         loads = "\n".join(f'    "{n}": {w},' for n, w in power["loads"])
+        cells, pack_wh = pack_energy(product, library or {})
+        run_time = f'''
+# {cells} cells on the parts list. Full discharge, with no loss to temperature,
+# ageing or discharge rate, so a real pack gives less.
+PACK_WH = {pack_wh}
+print(f"Run time on the {cells}-cell, {{PACK_WH}} Wh pack: "
+      f"{{PACK_WH / (total / DCDC_EFFICIENCY):.1f}} h")
+''' if cells else ""
         return f'''#!/usr/bin/env python3
 """Power budget simulation for {label}."""
 # Continuous load per subsystem, in watts, at the stated operating point.
@@ -342,7 +379,7 @@ print("-" * 62)
 print(f"{{'TOTAL':<44}} {{total:>7.3f}} W")
 print(f"{{BUS_V}}V bus current: {{total / BUS_V * 1000:.0f}} mA")
 print(f"Input power at {{DCDC_EFFICIENCY:.0%}} DC-DC efficiency: {{total / DCDC_EFFICIENCY:.2f}} W")
-'''
+{run_time}'''
 
     if kind == "duty":
         modes = "\n".join(f'    "{n}": ({a}, {d}),' for n, a, d in power["modes"])
@@ -442,7 +479,7 @@ def generate_product(division: str, product: dict, library: dict, check: bool) -
     files = {
         "product_datasheet.md": render_datasheet(product),
         "bom.csv": render_bom(product, library),
-        os.path.join("simulation", "power_budget_sim.py"): render_power_sim(product),
+        os.path.join("simulation", "power_budget_sim.py"): render_power_sim(product, library),
         # CAD artefacts, all derived from the same catalog entry as the
         # datasheet and BOM so the three can never describe different boards.
         os.path.join("hardware", "pcb", f"{slug}.kicad_pcb"): cad_render.render_kicad_pcb(

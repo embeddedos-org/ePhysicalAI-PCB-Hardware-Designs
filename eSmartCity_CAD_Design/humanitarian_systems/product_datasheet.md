@@ -11,7 +11,7 @@ Field deployment kit providing connectivity, beneficiary registration and cold c
 | **Connectivity** | Satellite backhaul, Wi-Fi 6 local network, LoRa mesh |
 | **Registration** | Offline-capable beneficiary registration with sync |
 | **Cold chain** | 8 monitored vaccine and medicine storage channels |
-| **Power** | 40W solar with 5-day autonomy, 12V vehicle input |
+| **Power** | 40W solar, 12V vehicle input; 7.9 h on the 12-cell pack at continuous load |
 | **Repairability** | Socketed modules, no adhesives, documented spares |
 | **Environment** | IP66, -10degC to +55degC, dust and sand resistant |
 
