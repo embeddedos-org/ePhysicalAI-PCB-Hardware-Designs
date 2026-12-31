@@ -10,7 +10,7 @@ U9,1,SE050,HX2QFN20,NXP,SE050C2HQ1/Z01SDZ,Secure element for radio identity,3.40
 U10-U11,2,DP83867,HTQFP64,Texas Instruments,DP83867IRPAPR,Gigabit Ethernet backhaul,6.80,13.60,Mouser
 U12,1,BQ25798,VQFN29,Texas Instruments,BQ25798RQMR,Battery charger for isolated operation,4.80,4.80,Mouser
 U13-U16,4,TPS54360B,SO-8 PowerPAD,Texas Instruments,TPS54360BDDAR,Primary buck regulator,2.90,11.60,Mouser
-BT1-BT8,8,3500mAh 18650,18650,Samsung SDI,INR18650-35E,72-hour resilience battery pack,4.60,36.80,Digi-Key
+BT1-BT8,8,3500mAh 18650,18650,Samsung SDI,INR18650-35E,Resilience battery pack,4.60,36.80,Digi-Key
 ANT1-ANT2,2,LTE FPC,Flex,Taoglas,FXUB63.07.0150C,Wideband 600MHz-6GHz flexible PCB antenna,6.90,13.80,Mouser
 PCB1,1,8-layer FR4,Custom,EmbeddedOS,EOS-PCB-8L-C3,"8-layer FR-4 PCB, ENIG, IPC Class 3",24.00,24.00,Custom
 ENC1,1,IP67 aluminium,Custom,EmbeddedOS,EOS-ENCL-IP67-AL,Die-cast aluminium IP67 enclosure with gasket,34.00,34.00,Custom

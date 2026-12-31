@@ -11,7 +11,7 @@ U14,1,64GB eMMC,FBGA153,Micron,MTFC64GAKAENA-4M,Configuration and logging,18.00,
 U15-U16,2,DP83867,HTQFP64,Texas Instruments,DP83867IRPAPR,Gigabit Ethernet,6.80,13.60,Mouser
 U17-U20,4,BQ25798,VQFN29,Texas Instruments,BQ25798RQMR,Solar MPPT charge controller,4.80,19.20,Mouser
 U21-U28,8,LT8640,QFN18,Analog Devices,LT8640IUDC#PBF,Point-of-load regulator,6.40,51.20,Mouser
-BT1-BT40,40,3500mAh 18650,18650,Samsung SDI,INR18650-35E,48-hour autonomy battery bank,4.60,184.00,Digi-Key
+BT1-BT40,40,3500mAh 18650,18650,Samsung SDI,INR18650-35E,Battery bank,4.60,184.00,Digi-Key
 PV1-PV40,40,5W PV panel,Custom,EmbeddedOS,EOS-PV-5W-MONO,200W solar array,12.50,500.00,Custom
 J1-J2,2,SFP+ cage,Press-fit,TE Connectivity,2007196-1,"SFP+ cage and connector assembly, 10Gbps",8.40,16.80,Mouser
 J3-J8,6,SMA edge,Edge mount,Amphenol,132289,"SMA edge-launch RF connector, DC-18GHz",6.80,40.80,Mouser

@@ -11,7 +11,7 @@ Public safety communications node bridging mission-critical push-to-talk over 5G
 | **Cellular** | 5G NR Sub-6GHz with 3GPP MCPTT, MCVideo and MCData |
 | **Legacy bridging** | TETRA and P25 gateway with transcoding |
 | **Priority** | 3GPP ARP and pre-emption for responder traffic |
-| **Resilience** | Isolated operation when backhaul is lost, 72-hour battery |
+| **Resilience** | Isolated operation when backhaul is lost; 5.0 h on the 8-cell pack at continuous load |
 | **Location** | GNSS with indoor dead-reckoning fallback |
 | **Environment** | IP67, -30degC to +60degC, MIL-STD-810H shock |
 

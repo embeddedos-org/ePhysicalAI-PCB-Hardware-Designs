@@ -323,7 +323,7 @@
     (comp (ref "BT1")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -334,7 +334,7 @@
     (comp (ref "BT2")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -345,7 +345,7 @@
     (comp (ref "BT3")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -356,7 +356,7 @@
     (comp (ref "BT4")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -367,7 +367,7 @@
     (comp (ref "BT5")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -378,7 +378,7 @@
     (comp (ref "BT6")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -389,7 +389,7 @@
     (comp (ref "BT7")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -400,7 +400,7 @@
     (comp (ref "BT8")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -411,7 +411,7 @@
     (comp (ref "BT9")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -422,7 +422,7 @@
     (comp (ref "BT10")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -433,7 +433,7 @@
     (comp (ref "BT11")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -444,7 +444,7 @@
     (comp (ref "BT12")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -455,7 +455,7 @@
     (comp (ref "BT13")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -466,7 +466,7 @@
     (comp (ref "BT14")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -477,7 +477,7 @@
     (comp (ref "BT15")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -488,7 +488,7 @@
     (comp (ref "BT16")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -499,7 +499,7 @@
     (comp (ref "BT17")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -510,7 +510,7 @@
     (comp (ref "BT18")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -521,7 +521,7 @@
     (comp (ref "BT19")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -532,7 +532,7 @@
     (comp (ref "BT20")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -543,7 +543,7 @@
     (comp (ref "BT21")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -554,7 +554,7 @@
     (comp (ref "BT22")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -565,7 +565,7 @@
     (comp (ref "BT23")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -576,7 +576,7 @@
     (comp (ref "BT24")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -587,7 +587,7 @@
     (comp (ref "BT25")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -598,7 +598,7 @@
     (comp (ref "BT26")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -609,7 +609,7 @@
     (comp (ref "BT27")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -620,7 +620,7 @@
     (comp (ref "BT28")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -631,7 +631,7 @@
     (comp (ref "BT29")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -642,7 +642,7 @@
     (comp (ref "BT30")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -653,7 +653,7 @@
     (comp (ref "BT31")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -664,7 +664,7 @@
     (comp (ref "BT32")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -675,7 +675,7 @@
     (comp (ref "BT33")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -686,7 +686,7 @@
     (comp (ref "BT34")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -697,7 +697,7 @@
     (comp (ref "BT35")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -708,7 +708,7 @@
     (comp (ref "BT36")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -719,7 +719,7 @@
     (comp (ref "BT37")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -730,7 +730,7 @@
     (comp (ref "BT38")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -741,7 +741,7 @@
     (comp (ref "BT39")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")
@@ -752,7 +752,7 @@
     (comp (ref "BT40")
       (value "3500mAh 18650")
       (footprint "18650")
-      (description "48-hour autonomy battery bank")
+      (description "Battery bank")
       (fields
         (field (name "Manufacturer") "Samsung SDI")
         (field (name "MPN") "INR18650-35E")

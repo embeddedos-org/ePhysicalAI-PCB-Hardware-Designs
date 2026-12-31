@@ -24,3 +24,9 @@ print("-" * 62)
 print(f"{'TOTAL':<44} {total:>7.3f} W")
 print(f"{BUS_V}V bus current: {total / BUS_V * 1000:.0f} mA")
 print(f"Input power at {DCDC_EFFICIENCY:.0%} DC-DC efficiency: {total / DCDC_EFFICIENCY:.2f} W")
+
+# 40 cells on the parts list. Full discharge, with no loss to temperature,
+# ageing or discharge rate, so a real pack gives less.
+PACK_WH = 504.0
+print(f"Run time on the 40-cell, {PACK_WH} Wh pack: "
+      f"{PACK_WH / (total / DCDC_EFFICIENCY):.1f} h")

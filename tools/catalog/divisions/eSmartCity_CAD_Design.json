@@ -19,7 +19,7 @@
         ["Cellular", "5G NR Sub-6GHz with 3GPP MCPTT, MCVideo and MCData"],
         ["Legacy bridging", "TETRA and P25 gateway with transcoding"],
         ["Priority", "3GPP ARP and pre-emption for responder traffic"],
-        ["Resilience", "Isolated operation when backhaul is lost, 72-hour battery"],
+        ["Resilience", "Isolated operation when backhaul is lost; 5.0 h on the 8-cell pack at continuous load"],
         ["Location", "GNSS with indoor dead-reckoning fallback"],
         ["Environment", "IP67, -30degC to +60degC, MIL-STD-810H shock"]
       ],
@@ -47,7 +47,7 @@
         {"ref": "U9", "part": "dp83867", "qty": 2, "description": "Gigabit Ethernet backhaul"},
         {"ref": "U10", "part": "bq25798", "qty": 1, "description": "Battery charger for isolated operation"},
         {"ref": "U11", "part": "tps54360", "qty": 4, "description": "Primary buck regulator"},
-        {"ref": "BT1", "part": "batt_18650", "qty": 8, "description": "72-hour resilience battery pack"},
+        {"ref": "BT1", "part": "batt_18650", "qty": 8, "description": "Resilience battery pack"},
         {"ref": "ANT1", "part": "ant_lte_fpc", "qty": 2},
         {"ref": "PCB1", "part": "pcb_8l_c3", "qty": 1},
         {"ref": "ENC1", "part": "encl_ip67_alu", "qty": 1},
@@ -84,7 +84,7 @@
         ["Backhaul", "5G, satellite, or wired, with automatic failover"],
         ["Responder tracking", "GNSS plus UWB for indoor positioning"],
         ["Capacity", "250 tracked responders, 60 concurrent voice channels"],
-        ["Endurance", "18 hours on internal battery, hot-swappable"]
+        ["Endurance", "6.3 h on the 12-cell internal pack at continuous load, hot-swappable"]
       ],
       "pcb": [
         ["Layers", "10"],
@@ -111,7 +111,7 @@
         {"ref": "U10", "part": "ksz8863", "qty": 1, "description": "Local switch fabric"},
         {"ref": "U11", "part": "lcd_ips_5in", "qty": 1, "description": "Command console display"},
         {"ref": "U12", "part": "bq25798", "qty": 1, "description": "Hot-swap battery charger"},
-        {"ref": "BT1", "part": "batt_18650", "qty": 12, "description": "18-hour endurance pack"},
+        {"ref": "BT1", "part": "batt_18650", "qty": 12, "description": "Internal battery pack"},
         {"ref": "ANT1", "part": "ant_lte_fpc", "qty": 3},
         {"ref": "PCB1", "part": "pcb_8l_c3", "qty": 1},
         {"ref": "C1", "part": "cap_100n_0402", "qty": 170},
@@ -508,7 +508,7 @@
         ["Connectivity", "Satellite backhaul, Wi-Fi 6 local network, LoRa mesh"],
         ["Registration", "Offline-capable beneficiary registration with sync"],
         ["Cold chain", "8 monitored vaccine and medicine storage channels"],
-        ["Power", "40W solar with 5-day autonomy, 12V vehicle input"],
+        ["Power", "40W solar, 12V vehicle input; 7.9 h on the 12-cell pack at continuous load"],
         ["Repairability", "Socketed modules, no adhesives, documented spares"],
         ["Environment", "IP66, -10degC to +55degC, dust and sand resistant"]
       ],
@@ -572,7 +572,7 @@
         ["Coverage", "8 km radius rural macro, 64 concurrent users"],
         ["Backhaul", "Point-to-point 5-6 GHz, 40 km at 400 Mbps"],
         ["Spectrum", "Sub-6GHz NR bands plus licensed-exempt backhaul"],
-        ["Power", "200W solar array with 48-hour battery autonomy"],
+        ["Power", "200W solar array; 5.4 h on the 40-cell pack at continuous load"],
         ["Mounting", "Tower or pole, 30 kg including radome"],
         ["Environment", "IP66, -30degC to +55degC"]
       ],
@@ -601,7 +601,7 @@
         {"ref": "U10", "part": "dp83867", "qty": 2, "description": "Gigabit Ethernet"},
         {"ref": "U11", "part": "bq25798", "qty": 4, "description": "Solar MPPT charge controller"},
         {"ref": "U12", "part": "lt8640", "qty": 8, "description": "Point-of-load regulator"},
-        {"ref": "BT1", "part": "batt_18650", "qty": 40, "description": "48-hour autonomy battery bank"},
+        {"ref": "BT1", "part": "batt_18650", "qty": 40, "description": "Battery bank"},
         {"ref": "PV1", "part": "solar_5w", "qty": 40, "description": "200W solar array"},
         {"ref": "J1", "part": "sfp_cage", "qty": 2},
         {"ref": "J2", "part": "sma_edge", "qty": 6},

@@ -11,7 +11,7 @@ U13-U14,2,64GB eMMC,FBGA153,Micron,MTFC64GAKAENA-4M,Incident log and map storage
 U15,1,KSZ8863,LQFP48,Microchip,KSZ8863MLLI,Local switch fabric,7.40,7.40,Mouser
 U16,1,5in 800x480 IPS,Module,Riverdi,RVT50HQSNWC00-B,Command console display,42.00,42.00,Mouser
 U17,1,BQ25798,VQFN29,Texas Instruments,BQ25798RQMR,Hot-swap battery charger,4.80,4.80,Mouser
-BT1-BT12,12,3500mAh 18650,18650,Samsung SDI,INR18650-35E,18-hour endurance pack,4.60,55.20,Digi-Key
+BT1-BT12,12,3500mAh 18650,18650,Samsung SDI,INR18650-35E,Internal battery pack,4.60,55.20,Digi-Key
 ANT1-ANT3,3,LTE FPC,Flex,Taoglas,FXUB63.07.0150C,Wideband 600MHz-6GHz flexible PCB antenna,6.90,20.70,Mouser
 PCB1,1,8-layer FR4,Custom,EmbeddedOS,EOS-PCB-8L-C3,"8-layer FR-4 PCB, ENIG, IPC Class 3",24.00,24.00,Custom
 C1-C170,170,100nF,0402,Murata,GRM155R71C104KA88D,100nF X7R decoupling capacitor 16V,0.02,3.40,Mouser

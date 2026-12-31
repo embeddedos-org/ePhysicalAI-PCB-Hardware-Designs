@@ -294,6 +294,12 @@ has never run.
 
 ### Fixed
 
+- Four smart-city designs promised a battery run time their own cells cannot give (#164):
+  `public_safety` 72 h (now 5.0 h), `rural_connectivity` 48 h (5.4 h), `emergency_response` 18 h
+  (6.3 h) and `humanitarian_systems` 5 days (7.9 h). The datasheets now state what the cells on
+  the parts list give at the script's continuous load. The power script of a `budget` product
+  with cells prints that run time, from the new `cell_wh` in `components.json`, and a test fails
+  when the datasheet says something else. The packs and the loads are unchanged.
 - `tools/eos_boards`: the finishing step no longer crashes in `prune_dangling`. KiCad 10's Python
   bindings broke when the proxies of removed tracks and vias were freed (`TypeError:
   'swig_runtime_data5.SwigPyObject' object is not iterable`, exit 139; 3 of the EoS Feather

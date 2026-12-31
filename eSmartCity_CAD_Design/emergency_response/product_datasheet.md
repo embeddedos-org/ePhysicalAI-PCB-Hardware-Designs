@@ -13,7 +13,7 @@ Deployable incident command unit providing dispatch, responder tracking and mult
 | **Backhaul** | 5G, satellite, or wired, with automatic failover |
 | **Responder tracking** | GNSS plus UWB for indoor positioning |
 | **Capacity** | 250 tracked responders, 60 concurrent voice channels |
-| **Endurance** | 18 hours on internal battery, hot-swappable |
+| **Endurance** | 6.3 h on the 12-cell internal pack at continuous load, hot-swappable |
 
 ## PCB Specifications
 | Parameter | Value |
